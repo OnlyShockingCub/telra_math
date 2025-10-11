@@ -14,11 +14,16 @@
     </style>
     <audio id="cat-audio" src="sounds/ear_killer.mp3" loop></audio>
     <script>
+<<<<<<< HEAD
         while (!window.confirm("Please allow pop-ups to continue. Click OK after enabling pop-ups.")) {
             alert("Allow pop ups to continue");
         }
         const btn = document.createElement('button');
         btn.textContent = 'Play Cat Audio';
+=======
+        const btn = document.createElement('button');
+        btn.textContent = 'Surprise';
+>>>>>>> 54be8c7 (added changes)
         btn.onclick = function() {
             document.getElementById('cat-audio').play();
             btn.remove();
